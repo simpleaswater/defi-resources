@@ -198,6 +198,7 @@ Decentralized finance (#defi) is the movement that leverages open source softwar
   - [Multis](https://multis.co) ([white paper](https://multis.co/white-paper.html)) - Interface for multisig contracts positioned as "cryptobank for companies"
   - [Settle](https://settle.finance) - Web interface that combines chat with different crypto tools (including portfolio tracking and integration with DeFi protocols) and an "app store" for developers
   - [Zerion](https://zerion.io) ([source code](https://github.com/zeriontech)) - Interface to decentralized finance protocols positioned as "trustless banking"
+  - [IMBA Wallet](https://imbawallet.com/) ([MCP](https://github.com/IMBAwallet/agent-mcp)) - Multi-chain crypto wallet (USDT TRC-20/TON, TON, BTC) with instant virtual Visa/Mastercard cards (Apple/Google Pay), travel eSIMs, and Ed25519 AI agent API/MCP
 
 <a name="analytics" />
 
